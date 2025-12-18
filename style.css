@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: rgb(139, 211, 144);
+}
+
+header {
+    background: #3f8422;
+    padding: 15px;
+}
+
+nav {
+    display: flex;               
+    justify-content: space-around; 
+    background-color: #3f8422;
+    padding: 15px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;  
+}
+
+nav a:hover {
+    color:purple;  
+}
+
+.content {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+}
+
+.center {
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    text-align: center;
+    color: #1f4fa5;
+}
+
+.portfolio-img {
+    display: block;
+    width: 250px;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #3f8422;
+    color: white;
+    padding: 15px 0;
+    margin-top: 30px;
+    bottom: 0%;
+    position: fixed;
+    width: 100%;
+}
+
+
+
+
+.form-box {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    background: #1f4fa5;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #144080;
+}
+
+.title {
+  text-align: center;
+  font-size: 30px;
+}
+
+.card-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.education-card {
+  width: 200px;
+  background: lightblue;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+}
+
+.education-card:hover {
+  background: rgb(46, 168, 126);
+}
+
+.card-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+
+
+
+
+ 
